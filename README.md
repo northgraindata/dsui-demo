@@ -342,7 +342,7 @@ The tour ends with the code-repository plugin and a Plugin SDK contribution
 example. Product code provides generic slots, positioning, named targets and
 interaction notifications; the story and repair code live in `plugins/demo-guide`.
 
-The demo image pins DSUI release v0.3.2 (commit `80c211ff3f223f3492af3ce9c22f0598d98e2271`)
+The demo image pins DSUI release v0.6.0 (commit `2728b3cf949ae3ea0ead82b9dc89145be4dd0bd0`)
 and reports that version in its telemetry. It builds the server, the adapters and the
 SDK from that source, so a new release is adopted by changing `DSUI_REF` and
 `DSUI_VERSION` in the `Dockerfile` together.
